@@ -1,0 +1,18 @@
+{
+  "name": "sms-telegram-forwarder",
+  "version": "1.0.0",
+  "description": "Forwards Lamix agent SMS/OTP records to a Telegram channel via Vercel Cron",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "axios-cookiejar-support": "^5.0.3",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "libphonenumber-js": "^1.13.10",
+    "tough-cookie": "^5.0.0"
+  }
+}
